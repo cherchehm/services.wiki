@@ -24,4 +24,5 @@ F. 其他任何您感兴趣的问题，我们的团队都可以试图用开源�
 
 （三）联系方式：
 
-电子邮件：cherchehm@protonmail.com 即时通讯软件：下载阅后即焚软件Wickr Me，用户名：cherchehm
+电子邮件：cherchehm@protonmail.com 
+即时通讯软件：下载阅后即焚软件Wickr Me，用户名：cherchehm
